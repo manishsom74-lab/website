@@ -1,0 +1,67 @@
+Hero Section
+(This is the first thing people see at the top of your site)
+
+Headline: Empower Your Projects with Free, Open-Source Tools
+Subheadline: Discover a curated collection of powerful, community-driven software for developers, designers, and everyday creators. No paywalls. Just pure utility.
+
+Calls to Action (Buttons):
+
+[ Explore the Tools ]
+
+[ Submit a Tool ]
+
+Value Proposition
+(Explain why users should care and why open-source matters)
+
+Why Choose Open Source?
+Completely Free: Get premium functionality without the premium price tag or hidden subscription fees.
+
+Community-Driven: Software built, maintained, and constantly improved by passionate developers worldwide.
+
+Transparent & Secure: Open code means verifiable security, ultimate privacy, and endless customization options.
+
+No Vendor Lock-in: You own your data and control how you use your tools.
+
+Featured Categories
+(Help users navigate to what they need quickly)
+
+Browse Our Directory
+💻 Developer Tools: Frameworks, code editors, and deployment utilities to streamline your workflow.
+
+🎨 Design & Media: Free alternatives for image editing, vector graphics, and video production.
+
+📈 Productivity & Office: Task managers, open-source office suites, and privacy-focused note-taking apps.
+
+🛡️ Privacy & Security: Password managers, VPNs, and file encryption software to keep your digital life safe.
+
+Featured Tools / "Tool of the Week"
+(Highlight your best or most popular tools here)
+
+Trending This Week
+Tool Name	Category	What it does	Link
+[Tool Name 1]	Productivity	A complete, privacy-first alternative to Notion.	[ View Tool ]
+[Tool Name 2]	Developer	A lightweight, fast, and customizable code editor.	[ View Tool ]
+[Tool Name 3]	Design	Professional-grade vector graphics creation.	[ View Tool ]
+Community & Contribution Section
+(Encourage user engagement and growth)
+
+Help Us Grow the Open-Source Ecosystem
+Do you know an amazing open-source project that belongs on this list? Did you build something the world needs to see? Help us expand our directory.
+
+[ Submit a New Tool ]
+
+Footer
+(Standard navigation and legal links)
+
+Navigation: Home | All Tools | Categories | About Us | Blog
+
+Support: Contact Us | FAQ | Submit a Tool
+
+Legal: Privacy Policy | Terms of Service | Open Source License Info
+
+Socials: [GitHub Icon] [Twitter/X Icon] [Discord Icon]
+
+
+
+
+
